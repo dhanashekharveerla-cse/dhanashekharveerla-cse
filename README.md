@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi, I'm a BTech CSE Student 
 
-<!--
-**dhanashekharveerla-cse/dhanashekharveerla-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Computer Science and Engineering student
+ Learning Java and Data Structures & Algorithms
+ Practising Python programming
+ Exploring Full Stack Development
+ Interested in Cybersecurity
+ Building projects and improving my technical skills
+ 
+Technical Interests
+
+->Java
+->Python
+->HTML
+->CSS
+->JavaScript
+->SQL
+->Linux
+->Git and GitHub
+
+
+Current Goals
+
+->Strengthen programming fundamentals
+->Solve DSA problems using Java
+->Build Full Stack applications
+->Learn cybersecurity fundamentals
+->Prepare for internships
+
+Connect With Me
+
+www.linkedin.com/in/dhanashekhar-veerla
+
+
+Thanks for visiting my profile!
+
